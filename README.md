@@ -95,3 +95,94 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
+
+
+📱 React Native CLI Boilerplate (Production Ready)
+
+This repository provides a minimal, production-ready React Native CLI boilerplate designed for teams.
+It focuses on clean structure, strict hygiene, and fork-friendly defaults without over-engineering.
+
+🧱 Project Structure
+
+The application code is separated from native entry points for better scalability.
+
+.
+├── android/                # Android native code
+├── ios/                    # iOS native code (macOS only)
+├── src/                    # Application source code
+│   ├── App.tsx             # Root App component
+│   ├── index.ts            # AppRegistry entry
+│   ├── config/
+│   │   └── env.ts          # Environment variables access layer
+│   ├── components/         # Reusable UI components
+│   ├── screens/            # Screen-level components
+│   ├── services/           # API / business logic
+│   └── utils/              # Helpers & utilities
+├── index.js                # Native entry point (DO NOT REMOVE)
+├── .eslintrc.js            # ESLint configuration
+├── .eslintignore           # ESLint ignore rules
+├── .prettierrc             # Prettier formatting rules
+├── .gitignore              # Git hygiene rules
+├── metro.config.js         # Metro bundler config
+├── package.json
+└── README.md
+
+🚪 Entry Points Explained
+
+This project intentionally uses two entry files:
+
+index.js (root)
+
+Native entry point used by Android/iOS.
+It only bootstraps the app.
+
+src/index.ts
+
+Actual application entry point.
+Registers the app with React Native.
+
+🔐 Environment Variables
+
+Environment variables are handled using react-native-config.
+
+Files
+
+.env → local only (ignored by git)
+
+.env.example → committed for reference
+
+🧹 Linting & Formatting
+
+This boilerplate enforces consistent code quality using ESLint and Prettier.
+
+Tools Used
+
+ESLint
+
+Prettier
+
+TypeScript ESLint
+
+React & React Native ESLint plugins
+
+Key Principles
+
+Prettier controls formatting
+
+ESLint focuses on logic and best practices
+
+No noisy or over-strict rules
+
+CI-safe defaults
+
+🚀 Next Planned Additions
+
+Test setup (Jest)
+
+CI pipeline (GitHub Actions)
+
+Contribution guidelines
+
+PR template
