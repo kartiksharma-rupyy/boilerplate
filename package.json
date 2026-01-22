@@ -10,10 +10,15 @@
     "format": "prettier --write .",
     "start": "react-native start",
     "test": "jest",
-    "test:watch": "jest --watch"
+    "test:watch": "jest --watch",
+     "android:staging": "ENVFILE=.env.staging npx react-native run-android",
+    "android:prod": "ENVFILE=.env.production npx react-native run-android",
+    "ios:staging": "ENVFILE=.env.staging npx react-native run-ios",
+    "ios:prod": "ENVFILE=.env.production npx react-native run-ios"
   },
   "dependencies": {
     "@react-native/new-app-screen": "0.83.1",
+    "axios": "^1.13.2",
     "react": "19.2.0",
     "react-native": "0.83.1",
     "react-native-config": "^1.6.1",

@@ -177,12 +177,36 @@ No noisy or over-strict rules
 
 CI-safe defaults
 
-🚀 Next Planned Additions
 
-Test setup (Jest)
 
-CI pipeline (GitHub Actions)
+📝 Work Done Today
 
-Contribution guidelines
+Verified React Native CLI setup and Metro bundler
 
-PR template
+Fixed black screen by rendering visible content in App.tsx
+
+Added a minimal, working Button component
+
+Confirmed button press handling using console.log / alerts
+
+Created a clean src/-based architecture
+
+Added placeholder files to avoid empty folders:
+
+components/Button.tsx
+
+components/index.ts
+
+screens/index.ts
+
+services/api.ts
+
+utils/index.ts
+
+navigation/AppNavigator.tsx
+
+Set up staging and production environment support using react-native-config
+
+Verified Fast Refresh and Metro cache reset behavior
+
+Ensured boilerplate runs correctly on Android device/emulator
