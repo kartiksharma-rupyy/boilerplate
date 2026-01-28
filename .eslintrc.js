@@ -33,11 +33,5 @@ module.exports = {
     },
   ],
 };
- // "@hooks/": ["hooks/"],
-      // "@pages/": ["pages/"],
-      // "@constants/": ["constants/"],
-      // "@assets/": ["assets/"],
-      // "@utils/": ["utils/"],
-      // "@services/": ["services/"],
-      // "@helpers/": ["helpers/"],
-      // "@interfaces/": ["interfaces/"]
+
+ 

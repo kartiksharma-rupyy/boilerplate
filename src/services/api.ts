@@ -1,9 +1,13 @@
-import axios from 'axios';
-import { API_BASE_URL } from '../config/env';
+import { BaseAPI } from './BaseAPI';
 
-const api = axios.create({
-  baseURL: API_BASE_URL,
-  timeout: 10000,
-});
+class ApiService extends BaseAPI {
+  // Add specific API methods here
+  // Example:
+  // async getUser(id: string) {
+  //   return this.get(`/users/${id}`);
+  // }
+}
+
+const api = new ApiService();
 
 export default api;

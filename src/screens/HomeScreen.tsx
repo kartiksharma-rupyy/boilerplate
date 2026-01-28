@@ -1,9 +1,9 @@
-import React from 'react';
-import { StyleSheet } from 'react-native';
+import React, { JSX } from 'react';
 import { Button } from '../components';
 import { Alert } from 'react-native';
+import { styles } from './styles';
 
-const HomeScreen = () => {
+const HomeScreen = (): JSX.Element => {
   return (
      <Button
       title="Press me"
@@ -15,10 +15,7 @@ const HomeScreen = () => {
   );
 };
 
-const styles = StyleSheet.create({
-  button: {
-    margin: 20,
-  },
-});
+
 
 export default HomeScreen;
+
